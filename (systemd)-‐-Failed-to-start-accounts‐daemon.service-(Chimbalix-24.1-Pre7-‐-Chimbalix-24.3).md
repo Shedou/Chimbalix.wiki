@@ -2,10 +2,10 @@
 Проблема вызвана недоработкой в программе установки дистрибутива.
 
 Проблеме подвержены:\
-`- Chimbalix 24.1 Pre7 - 24.3.`
+`- Chimbalix 24.1 Pre7 - 24.3`
 
 Исправлено в:\
-`- Chimbalix 24.4 Alphachi.`
+`- Chimbalix 24.4 Alphachi`
 
 Решение проблемы состоит в удалении следующих файлов после завершения установки системы:\
 `/etc/systemd/system-generators/systemd-fstab-generator`\
