@@ -1,3 +1,5 @@
+## Проблема (systemd) ‐ Failed to start accounts‐daemon.service
+
 Система загружается некорректно в режиме systemd с последней ошибкой: "Failed to start accounts-daemon.service".\
 Проблема вызвана недоработкой в программе установки дистрибутива.
 
